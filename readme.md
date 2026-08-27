@@ -135,6 +135,7 @@ Community plugins owned by Capacitor are listed here.
 Independents plugins are listed here.
 
 - [App update](https://github.com/robingenz/capacitor-app-update) - Retrieving app update information on Android and iOS.
+- [Capgo](https://github.com/Cap-go/capacitor-updater) - Instant live / OTA updates for Capacitor apps with channels and rollback.
 - [App Tracking Transparency](https://github.com/mahnuh/capacitor-plugin-app-tracking-transparency) - Request user authorization to access app-related data for tracking the user or the device. iOS only.
 - [Background tasks](https://github.com/robingenz/capacitor-background-task) - A native plugin for running background tasks.
 - [Badge](https://github.com/robingenz/capacitor-badge) - Access and update the badge number of the app icon.
